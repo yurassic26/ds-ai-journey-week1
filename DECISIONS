@@ -12,3 +12,9 @@
 - Decision made: I chose to write it myself and add an `if` statement to check if the list is empty (`len(numbers) == 0`). 
 - Lesson learned: AI often forgets "edge cases" like empty lists. If I hadn't checked, the code would have tried to divide by zero and crashed.
 Verifying the logic before running the code is essential.
+
+- Date: 01/12/2026
+- Problem: I needed to calculate the average age from a dataset that had a missing value.
+- Options considered: I could have manually deleted the blank row in Excel, or I could let the Python library handle it.
+- Decision made: I let Pandas handle it using its default `.mean()` function. 
+- Lesson learned: I verified the result by doing the maths on paper first (32.5). I learned that Pandas automatically ignores missing values (`skipna=True`). If I hadn't checked the manual maths, I wouldn't have known if the library was lying to me or handling the blank space correctly.
