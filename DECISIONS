@@ -39,7 +39,7 @@ If you want to see the chart for yourself, you will need:
 - Lesson learned: The spec worked — the ghost point landed at 32.5/60000, and I verified the median by hand ((30+35)/2). I also noticed the imputed point sits off-trend, which taught me that column-wise median fill ignores relationships between columns. A better method would predict age from salary. Verification isn't just "does it run" — it's "does the result make sense."
 
 - Date: 04/12/2026
-- Problem**: I needed to explain my technical project to someone who doesn't code, and create a README that makes my GitHub portfolio look professional.
+- Problem: I needed to explain my technical project to someone who doesn't code, and create a README that makes my GitHub portfolio look professional.
 - Options considered: I could just list the Python libraries I used, or I could use the Feynman technique to explain the actual problem I solved.
 - Decision made: I chose to write the README using plain English, avoiding jargon like 'Pandas' or 'Median', so that a non-technical recruiter or friend could understand my thought process.
 - Lesson learned: Writing a good README is harder than writing the code itself. It forces you to truly understand the "why" behind your project, not just the "how". Clear communication is what makes a project usable by others.
