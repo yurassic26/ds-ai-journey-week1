@@ -43,3 +43,9 @@ If you want to see the chart for yourself, you will need:
 - Options considered: I could just list the Python libraries I used, or I could use the Feynman technique to explain the actual problem I solved.
 - Decision made: I chose to write the README using plain English, avoiding jargon like 'Pandas' or 'Median', so that a non-technical recruiter or friend could understand my thought process.
 - Lesson learned: Writing a good README is harder than writing the code itself. It forces you to truly understand the "why" behind your project, not just the "how". Clear communication is what makes a project usable by others.
+
+- Date: 05/12/2026
+- Problem: My Day 2 code worked, but it wasn't written to professional industry standards. It lacked documentation and robust error handling.
+- Options considered: I could have left it as it was since it worked, or I could ask an AI to audit it and refactor the code.
+- Decision made: I asked the AI to audit the code. I accepted its suggestions to add a Docstring, Type Hints, and better error handling (ValueError), because I verified that these changes make the code safer and easier for other humans to read.
+- Lesson learned: Refactoring is about writing code for humans, not just computers. AI is a great tool for auditing your own work, but I had to manually apply the changes to truly understand how Docstrings and Type Hints work.
