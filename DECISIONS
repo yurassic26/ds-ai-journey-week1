@@ -49,3 +49,10 @@ If you want to see the chart for yourself, you will need:
 - Options considered: I could have left it as it was since it worked, or I could ask an AI to audit it and refactor the code.
 - Decision made: I asked the AI to audit the code. I accepted its suggestions to add a Docstring, Type Hints, and better error handling (ValueError), because I verified that these changes make the code safer and easier for other humans to read.
 - Lesson learned: Refactoring is about writing code for humans, not just computers. AI is a great tool for auditing your own work, but I had to manually apply the changes to truly understand how Docstrings and Type Hints work.
+
+## Week 1 Retrospective
+- Date: 06/12/2026
+- Frustrations: Feeling overwhelmed by the lack of experience with so many new topics and concepts at once. I realised that to fix this, I need to create proper, clear notes so that readers (and my future self) can easily understand these new ideas.
+- Breakthroughs: Understanding that the code is just a translation of logic. Once I understood the correct underlying concepts, I was able to write the right code and get the correct results. The concept must come before the syntax.
+- Advice to my Day 1 self: Do not panic when you see a new word or concept. Break it down, write plain-English notes for it, and focus on understanding the logic before you worry about the code.
+- Goal for Week 2: I want to learn how to analyse a larger, real-world dataset and build a more complex data pipeline.
