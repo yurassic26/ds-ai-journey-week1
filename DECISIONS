@@ -69,3 +69,9 @@ Problem: I initially planned to build a geographical map of Tube stations. Howev
 Options considered: I could have spent hours searching for the exact original file, or I could adapt my project to use the data I actually had.
 Decision made: I pivoted to build a Lift Reliability Dashboard. I also had to perform data cleaning because the 'Minutes OOS' column contained commas, forcing Polars to read it as text. I used Polars string replacement and casting to convert it to integers.
 Lesson learned: Real-world data is rarely perfect. Instead of giving up when the data structure is unexpected, I adapted the project. I also learned that numbers formatted with commas (like 36,706) must be cleaned and cast to integers before a computer can do maths on them.
+
+Date: 09/12/2026
+Problem: I received a NameError because I accidentally removed the line that loads the CSV file into the 'df' variable while updating the data cleaning logic.
+Options considered: I could have just added the missing line back, or I could rewrite the whole script to ensure the logical flow was perfect.
+Decision made: I rewrote the script to ensure the data loading, cleaning, visualisation, and interactivity were all in the correct order.
+Lesson learned: Python reads code from top to bottom. A variable must always be defined before it is used. Keeping a clean, logical structure in my scripts prevents these simple but frustrating errors.
