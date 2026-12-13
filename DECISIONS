@@ -63,3 +63,9 @@ Problem: I wanted to start a real-world "Learning in Public" project using moder
 Options considered: I could have used Pandas and a simple CSV, or I could use Polars and Streamlit with real Transport for London (TfL) data. For the error, I could have ignored it or forced Python to use a modern encoding standard.
 Decision made: I chose the TfL data and Polars. To fix the encoding crash, I imported the sys library and forced the standard output to use UTF-8 (sys.stdout.reconfigure(encoding='utf-8')).
 Lesson learned: Real-world data and real-world environments (like Windows terminals) are messy. Learning to debug environment-specific errors like UTF-8 encoding is just as important as writing the data analysis code itself. Polars is incredibly fast and its syntax is very clean.
+
+Date: 08/12/2026
+Problem: I initially planned to build a geographical map of Tube stations. However, the CSV file I downloaded contained Lift Outages data instead of Latitude/Longitude coordinates, causing my map code to crash.
+Options considered: I could have spent hours searching for the exact original file, or I could adapt my project to use the data I actually had.
+Decision made: I pivoted to build a Lift Reliability Dashboard. I also had to perform data cleaning because the 'Minutes OOS' column contained commas, forcing Polars to read it as text. I used Polars string replacement and casting to convert it to integers.
+Lesson learned: Real-world data is rarely perfect. Instead of giving up when the data structure is unexpected, I adapted the project. I also learned that numbers formatted with commas (like 36,706) must be cleaned and cast to integers before a computer can do maths on them.
