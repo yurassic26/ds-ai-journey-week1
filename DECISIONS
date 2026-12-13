@@ -75,3 +75,9 @@ Problem: I received a NameError because I accidentally removed the line that loa
 Options considered: I could have just added the missing line back, or I could rewrite the whole script to ensure the logical flow was perfect.
 Decision made: I rewrote the script to ensure the data loading, cleaning, visualisation, and interactivity were all in the correct order.
 Lesson learned: Python reads code from top to bottom. A variable must always be defined before it is used. Keeping a clean, logical structure in my scripts prevents these simple but frustrating errors.
+
+Date: 10/12/2026
+Problem: I had built a functional dashboard, but it was sitting hidden on my hard drive. I needed to document it professionally and share it to build my public portfolio.
+Options considered: I could just post a screenshot on social media, or I could write a professional README and a "Learning in Public" LinkedIn post that highlights my debugging process.
+Decision made: I chose to write a detailed README explaining the pivots and bugs, and drafted a LinkedIn post that focuses on the problem-solving journey rather than just the final code.
+Lesson learned: "Learning in Public" is not about showing off perfect code; it is about showing how you think when things go wrong. Documenting the bugs (like the UTF-8 error and the wrong dataset) makes the project much more impressive to recruiters than a flawless script.
