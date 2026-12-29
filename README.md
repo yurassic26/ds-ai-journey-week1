@@ -1,7 +1,7 @@
 DS & AI Journey_Week 1
 
-Student:Yuri Vanessa Mosquera Penaranda
-Program:** Data Science & Artificial Intelligence (1st Year)University:UEL
+Student: Yuri Vanessa Mosquera Penaranda
+Program: Data Science & Artificial Intelligence (1st Year)University: UEL
 
 About This Repository
 This repo documents my first steps into Data Science & AI:
@@ -12,6 +12,7 @@ This repo documents my first steps into Data Science & AI:
 Week 1 Goals
 - [x] Set up Git & GitHub Desktop
 - [x] Create first repository
+- [x] Write a weekly decision log (`DECISIONS.md`)
 - [ ] Learn basic Git commands
 - [ ] Upload first Python script
 
