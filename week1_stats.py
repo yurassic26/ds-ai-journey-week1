@@ -1,17 +1,29 @@
-"""
-Week 1 — First real script in my DS & AI journey.
-Goal: compute basic statistics on a small dataset.
-"""
+import csv
+from pathlib import Path
 
-# A tiny sample (in a real project this comes from a CSV)
-grades = [78, 92, 85, 60, 99, 73, 88]
+   # Path relative to THIS file -> works no matter where you run it
+DATA_FILE = Path(__file__).parent / "data" / "sample.csv"
+
+def load_grades(path):
+       grades = []
+       with open(path, newline="") as f:
+           for row in csv.DictReader(f):          # reads header + rows
+               grades.append(float(row["grade"]))
+       return grades
 
 def summary(data):
-    n = len(data)
-    mean = sum(data) / n
-    minimum = min(data)
-    maximum = max(data)
-    return {"count": n, "mean": round(mean, 2), "min": minimum, "max": maximum}
+       return {
+           "count": len(data),
+           "mean": round(sum(data) / len(data), 2),
+           "min": min(data),
+           "max": max(data),
+       }
 
 if __name__ == "__main__":
-    print("Grade summary:", summary(grades))
+       if not DATA_FILE.exists():
+           print(f"No data file at {DATA_FILE}")
+           print("   Expected: data/ is gitignored, so it's NOT on GitHub.")
+           print("   Keep your datasets on your PC; push only the code.")
+       else:
+           grades = load_grades(DATA_FILE)
+           print("Grade summary:", summary(grades))
