@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data Science: NEVER commit raw/heavy data ---
+data/raw/
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.h5
+*.hdf5
+*.zip
+
+# --- Secrets / API keys ---
+.env
+*.key
+credentials.json
+
+# --- OS & editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
