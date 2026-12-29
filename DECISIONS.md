@@ -99,3 +99,8 @@ Lesson learned: "Learning in Public" is not about showing off perfect code; it i
 - Options considered: I could just list the libraries I used on my CV, or I could write a professional project description that highlights my problem-solving, pivoting, and deployment skills.
 - Decision made: I wrote a CV entry focusing on the "So What?" factor (the impact of the project), updated my LinkedIn post to share my full learning journey, and pinned my repositories on GitHub.
 - Lesson learned: Building the code is only half the job. Communicating the value of the code is what gets you hired. "Learning in Public" is not just about posting code; it is about showing your resilience, your ability to pivot when data is wrong, and your understanding of how local and cloud environments differ. I am now ready for the next phase of my journey.
+
+## 29/12/2026 — Week 1
+- Decision: Let Git auto-merge after deleting files in the browser.
+- Why: I edited on GitHub web AND locally, so the histories diverged.
+- Outcome: Merge commit created automatically; nothing lost.
