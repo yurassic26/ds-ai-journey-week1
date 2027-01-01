@@ -104,3 +104,9 @@ Lesson learned: "Learning in Public" is not about showing off perfect code; it i
 - Decision: Let Git auto-merge after deleting files in the browser.
 - Why: I edited on GitHub web AND locally, so the histories diverged.
 - Outcome: Merge commit created automatically; nothing lost.
+
+## 2027-01-01 — Week 2: Full-stack habit tracker MVP
+- Decision: Stack = React (Vite) + FastAPI + SQLite; deployed locally first.
+- Why: Python backend aligns with my DS/AI degree and future ML integration.
+- Debugs solved: PATH (uvicorn/npm), PowerShell Execution Policy (RemoteSigned), CORS (allow localhost:5173).
+- Dogfooding: Tracking my own DS/AI study habits, the product eats its own dog food.
